@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1"/>
+        <title>Survey Form</title>
+        <link rel="stylesheet" href="styles.css"/>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+
+
+    </head>
+    <body>
+        <div class="page-bg"></div>
+        <header class="page-header">
+            <h1>SURVEY FORM</h1>
+
+        </header>
+
+        <main class="wrap">
+            <form class="survey-card" action="#" method="post"
+            enctype="multipart/form-data">
+            <p class="lead">LET us know we can improve..</p>
+            <div class="row">
+                <label>*Name:</label>
+                <input type="text" name="name" placeholder="Enter your name "required>
+            </div>
+            <div class="row">
+                <label>*Email:</label>
+                <input type="email" name="email" placeholder="Enter your Email "required>
+            </div>
+            <div class="row">
+                <label>*Age:</label>
+                <input type="number" name="age" placeholder="Age" min="5" max="102" required>
+            </div>
+
+            <div class="row file-row">
+                <label>Upload File:</label>
+                <input type="file" name="file">
+
+            </div>
+
+            <div class="row">
+                <label>Which option best describes your current role ?:</label>
+                <select name="role">
+                    <option>Student</option>
+                    <option>FULL time job</option>
+                    <option>Part time job</option>
+                    <option>freelancer</option>
+                    <option>other</option>
+                </select>
+
+            </div>
+
+            <div class="row radio-row">
+                <label>*How likely is that you would recommend this program to a friend</label>
+                <div class="radios">
+                    <label><input type="radio" name = "recommend" value="not sure" checked>Not sure
+                    </label>
+                    <label><input type="radio" name = "recommend" value="maybe" checked>Maybe
+                    </label>
+                    <label><input type="radio" name = "recommend" value="definitely" checked>Definitely
+                    </label>
+                </div>
+            </div>
+
+            <div class="row">
+                <label>What do you like most here:</label>
+                <select name="like-most">
+                    <option selected disabled>select an option</option>
+                    <option>Project</option>
+                    <option>community</option>
+                    <option>Mentors</option>
+                </select>
+            </div>
+
+            <div class="row checkbox-row">
+                <label>Things that you Should be improved in the future(check all that apply):</label>
+                <div class="checks">
+                    <label><input type="checkbox" name="improve" value="front-end">front-end
+                    </label>
+                    <label><input type="checkbox" name="improve" value="back-end">back-end
+                    </label>
+                    <label><input type="checkbox" name="improve" value="data_visualization">Data visualization
+                    </label>
+                </div>
+            </div>
+
+            <div class="submit-row">
+                <button type="submit" class="btn">Submit</button>
+            </div>
+
+            
+            
+        </form>
+        </main>
+    </body>
+</html>
